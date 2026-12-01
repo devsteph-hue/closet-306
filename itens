@@ -1,0 +1,8 @@
+# quem;categoria;nome;cor;loja;região;preço;observação
+A;Parte de cima;EXEMPLO Camiseta lisa;branco;Loja exemplo;Região exemplo;25;apague esta linha
+A;Parte de baixo;EXEMPLO Calça jeans;jeans;Loja exemplo;Região exemplo;60;apague esta linha
+A;Sapatos;EXEMPLO Tênis casual;preto;Sapataria exemplo;Região exemplo;80;apague esta linha
+J;Barba;EXEMPLO Barba curta;castanho;Barbearia exemplo;Região exemplo;15;apague esta linha
+L;Maquiagem;EXEMPLO Batom;vermelho;Salão exemplo;Região exemplo;20;apague esta linha
+A;Cabelo;EXEMPLO Corte curto;castanho;Salão exemplo;Região exemplo;30;apague esta linha
+A;Óculos;EXEMPLO Óculos escuros;preto;Loja exemplo;Região exemplo;45;apague esta linha
