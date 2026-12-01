@@ -1,97 +1,44 @@
 <!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Closet de Leonida · guia de looks (site de fãs)</title>
+<title>Closet 306 · guia de looks (site de fãs)</title>
 <style>
-:root{--bg:#fff6ee;--sf:#fff;--tx:#2a2230;--mu:#7c7079;--ln:#eadccd;--a:#ff6b5a;--b:#1aa6a6;--ol:#2a2230}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
-header{padding:18px 16px 8px;max-width:760px;margin:0 auto}h1{margin:0;font-size:24px}h2{margin:0 0 8px;font-size:17px}
-main{max-width:760px;margin:0 auto;padding:8px 16px 40px}footer{max-width:760px;margin:0 auto;padding:0 16px 30px;color:var(--mu);font-size:12px}
+:root{--bg:#0d0b1e;--sf:#1a1633;--sf2:#241e45;--tx:#f4f0ff;--mu:#a79fc9;--ln:#3a3263;--a:#ff3d9a;--b:#2de2e6}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(1200px 500px at 50% -10%,#3b1463 0,var(--bg) 60%) fixed;color:var(--tx);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{padding:20px 16px 6px;max-width:820px;margin:0 auto}main{max-width:820px;margin:0 auto;padding:8px 16px 40px}footer{max-width:820px;margin:0 auto;padding:0 16px 30px;color:var(--mu);font-size:12px}
+h1{margin:0;font-size:30px;letter-spacing:2px;color:#fff;text-shadow:0 0 6px var(--a),0 0 22px var(--a)}h2{margin:0 0 8px;font-size:17px}
 button,input,select{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none}
-.tabs,.sw{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}.tabs button,.sw button{padding:8px 14px;border-radius:14px;border:2px solid var(--ol);background:var(--sf);font-weight:700}
-.tabs button.on{background:var(--a);color:#fff}.sw button.on{background:var(--b);color:#fff}
-.card{background:var(--sf);border:2px solid var(--ol);border-radius:20px;padding:14px;margin-bottom:14px;box-shadow:3px 4px 0 var(--ol)}
-.grid2{display:grid;grid-template-columns:150px 1fr;gap:14px;align-items:start}@media(max-width:480px){.grid2{grid-template-columns:110px 1fr}}
-.boneco{width:100%;height:auto;display:block}.mut{color:var(--mu);font-size:12.5px}.c{text-align:center}
-.slots,.lista,.rota{list-style:none;margin:0;padding:0}.slots li{display:flex;gap:6px;margin-bottom:6px}
-.slots li>button:first-child{flex:1;text-align:left;border:2px solid var(--ln);border-radius:14px;padding:7px 10px;background:var(--bg)}
-.slots small{display:block;color:var(--mu);font-size:11.5px;font-weight:700}.slots b{font-size:14px}.slots em{float:right;font-style:normal;font-weight:700;color:var(--b)}
-.x{width:34px;border-radius:12px;border:2px solid var(--ln);font-size:18px;color:var(--mu)}
-.lista li{display:grid;grid-template-columns:18px 1fr auto;gap:10px;align-items:center;padding:9px 0;border-top:1px solid var(--ln)}.lista li:first-child{border-top:0}
-.dot{width:18px;height:18px;border-radius:50%;border:2px solid var(--ol)}.lista small{display:block;color:var(--mu);font-size:12px}
-.lista .r{text-align:right;white-space:nowrap}.lista .r b{display:block}.mini{padding:5px 10px;border-radius:10px;border:2px solid var(--ol);background:var(--bg);font-weight:700;font-size:12.5px}
-.go{display:inline-block;padding:10px 16px;border-radius:14px;border:2px solid var(--ol);background:var(--a);color:#fff;font-weight:800;box-shadow:2px 3px 0 var(--ol)}
+.tabs,.sw{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.tabs button,.sw button{padding:8px 16px;border-radius:999px;border:1.5px solid var(--ln);background:var(--sf);font-weight:700}
+.tabs button.on{border-color:var(--a);box-shadow:0 0 12px var(--a);color:#fff}.sw button.on{border-color:var(--b);box-shadow:0 0 12px var(--b);color:#fff}
+.card{background:var(--sf);border:1.5px solid var(--ln);border-radius:20px;padding:14px;margin-bottom:14px}
+.grid2{display:grid;grid-template-columns:minmax(200px,300px) 1fr;gap:16px;align-items:start}@media(max-width:620px){.grid2{grid-template-columns:1fr}}
+.palco{position:relative;border-radius:16px;overflow:hidden;background:linear-gradient(#1b0b3a 0,#5a1a78 45%,#ff3d9a 78%,#ffb86b 100%);border:1.5px solid var(--a);box-shadow:0 0 18px rgba(255,61,154,.45)}
+.palco::after{content:"";position:absolute;left:0;right:0;bottom:0;height:16%;background:linear-gradient(#14102b,#0d0b1e);border-top:2px solid var(--b);box-shadow:0 -4px 18px var(--b)}
+.palco svg{position:relative;z-index:1;display:block;width:100%;height:auto}
+.neon{position:absolute;top:10px;left:0;right:0;text-align:center;font-weight:800;letter-spacing:4px;font-size:13px;color:#fff;text-shadow:0 0 6px var(--b),0 0 16px var(--b)}
+.mut{color:var(--mu);font-size:12.5px}
+.slots,.lista,.rota{list-style:none;margin:0;padding:0}.slots li{display:flex;gap:6px;margin-bottom:8px}
+.slots li>button:first-child{flex:1;text-align:left;border:1.5px solid var(--ln);border-radius:14px;padding:8px 12px;background:var(--sf2)}.slots li>button:first-child:hover{border-color:var(--b)}
+.slots small{display:block;color:var(--mu);font-size:11.5px;font-weight:700}.slots b{font-size:14.5px}.slots em{float:right;font-style:normal;font-weight:800;color:var(--b)}
+.x{width:36px;border-radius:12px;border:1.5px solid var(--ln);font-size:18px;color:var(--mu)}
+.lista li{display:grid;grid-template-columns:18px 1fr auto;gap:10px;align-items:center;padding:10px 0;border-top:1px solid var(--ln)}.lista li:first-child{border-top:0}
+.dot{width:18px;height:18px;border-radius:50%;border:2px solid #fff3}.lista small{display:block;color:var(--mu);font-size:12px}.lista .r{text-align:right;white-space:nowrap}.lista .r b{display:block;color:var(--b)}
+.mini{padding:5px 12px;border-radius:999px;border:1.5px solid var(--ln);background:var(--sf2);font-weight:700;font-size:12.5px}.mini:hover{border-color:var(--b)}
+.go{display:inline-block;padding:10px 18px;border-radius:999px;background:var(--a);color:#fff;font-weight:800;box-shadow:0 0 14px rgba(255,61,154,.6)}
 .filtros{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px}.filtros input{grid-column:1/-1}
-input,select{width:100%;padding:9px 10px;border-radius:12px;border:2px solid var(--ol);background:var(--sf)}
-.tot{display:flex;justify-content:space-between;align-items:center;font-size:18px;font-weight:800}.rota li{padding:8px 0;border-top:1px solid var(--ln)}.rota li:first-child{border-top:0}
-.acoes{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}code{background:var(--bg);padding:1px 5px;border-radius:6px}
+input,select{width:100%;padding:9px 12px;border-radius:12px;border:1.5px solid var(--ln);background:var(--sf2)}
+.tot{display:flex;justify-content:space-between;align-items:center;font-size:18px;font-weight:800}.tot span:last-child{color:var(--b)}
+.rota li{padding:8px 0;border-top:1px solid var(--ln)}.rota li:first-child{border-top:0}.acoes{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}code{background:var(--sf2);padding:1px 6px;border-radius:6px}
 </style></head><body>
-<header><h1>Closet de Leonida</h1><p class="mut" style="margin:2px 0 0">Monte o look, veja quanto custa e em que loja comprar cada peça.</p>
-<nav class="tabs" id="tabs"></nav></header>
+<header><h1>CLOSET 306</h1><p class="mut" style="margin:4px 0 0">Monte o look, veja quanto custa e em que loja comprar cada peça.</p><nav class="tabs" id="tabs"></nav></header>
 <main id="app"><p class="mut">Carregando…</p></main>
-<footer>Site de fãs, gratuito e sem vínculo com a Rockstar Games ou a Take-Two Interactive. Não usa imagens nem arquivos do jogo; nomes de itens, lojas e preços são informados pela comunidade e podem conter erros.</footer>
+<footer>Site de fãs, gratuito e sem vínculo com a Rockstar Games ou a Take-Two Interactive. Não usa imagens nem arquivos do jogo; as figuras são ilustrações originais. Nomes de itens, lojas e preços são informados pela comunidade e podem conter erros.</footer>
 <script>
 const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const QUEM={J:'Jason',L:'Lucia'};let ITENS=[];
 const ST={tab:'montar',quem:'J',look:{J:{},L:{}},pick:null,q:'',cat:'',ord:'nome',salvos:[]};
 try{const s=JSON.parse(localStorage.getItem('closet')||'{}');if(s.look)ST.look=s.look;if(s.salvos)ST.salvos=s.salvos;if(s.quem)ST.quem=s.quem}catch(e){}
 const salvar=()=>{try{localStorage.setItem('closet',JSON.stringify({look:ST.look,salvos:ST.salvos,quem:ST.quem}))}catch(e){}};
-const CORES={preto:'#1c1c22',branco:'#f5f3ee',cinza:'#8d9099',vermelho:'#d6323c',azul:'#3d7bd8',marinho:'#22305a',verde:'#3e9b5f',amarelo:'#f2c744',laranja:'#f2875a',rosa:'#f49ab8',roxo:'#8c78e8',marrom:'#8a5a3c',bege:'#dcc7a1',dourado:'#e3b04b',prata:'#c9cdd6',jeans:'#5b7fa8',loiro:'#e6c878',castanho:'#6b4428',ruivo:'#b5542a'};
-function cor(c){c=(c||'').trim().toLowerCase();if(/^#[0-9a-f]{3,8}$/.test(c))return c;return CORES[c]||CORES[c.split(' ')[0]]||'#b9b2c8'}
+const CORES={preto:'#17171f',branco:'#f5f3ee',cinza:'#8d9099',vermelho:'#d6323c',azul:'#3d7bd8',marinho:'#22305a',verde:'#3e9b5f',amarelo:'#f2c744',laranja:'#f2875a',rosa:'#f49ab8',roxo:'#8c78e8',marrom:'#8a5a3c',bege:'#dcc7a1',dourado:'#e3b04b',prata:'#c9cdd6',jeans:'#5b7fa8',loiro:'#e6c878',castanho:'#5a3a22',ruivo:'#b5542a'};
+function cor(c){c=(c||'').trim().toLowerCase();if(/^#[0-9a-f]{3,8}$/.test(c))return c;return CORES[c]||CORES[c.split(' ')[0]]||'#8c78e8'}
 function ler(txt){const out=[];for(const ln of String(txt||'').split(/\r?\n/)){const t=ln.trim();if(!t||t[0]==='#')continue;const p=ln.split(';').map(s=>s.trim());if(p.length<3||!p[2])continue;const q=(p[0]||'A').toUpperCase()[0];
   out.push({id:out.length,quem:'JLA'.includes(q)?q:'A',cat:p[1]||'Outros',nome:p[2],cor:p[3]||'',loja:p[4]||'',reg:p[5]||'',preco:parseFloat((p[6]||'').replace(/[^\d.]/g,''))||0,obs:p[7]||''})}return out}
-const chave=i=>i.cat+'|'+i.nome+'|'+i.cor,usa=(i,q)=>i.quem==='A'||i.quem===q,achar=k=>ITENS.find(i=>chave(i)===k);
-const cats=q=>[...new Set(ITENS.filter(i=>usa(i,q)).map(i=>i.cat))];
-const doLook=q=>Object.values(ST.look[q]||{}).map(achar).filter(Boolean);
-const grana=v=>'$'+Math.round(v).toLocaleString('en-US');
-function zona(cat){const c=cat.toLowerCase();return /cabel/.test(c)?'cabelo':/barb|bigod/.test(c)?'barba':/maqui|batom/.test(c)?'maq':/sapat|t[eê]nis|cal[cç]ad|bota|chinel/.test(c)?'pes':/chap|bon[eé]|gorro/.test(c)?'chapeu':/[oó]culos/.test(c)?'oculos':/baixo|cal[cç]a|short|saia|bermuda/.test(c)?'baixo':/cima|camis|jaquet|top|blusa|vestido|casaco|terno|regata/.test(c)?'cima':'ac'}
-function boneco(q){const z={};for(const i of doLook(q))z[zona(i.cat)]=cor(i.cor);const p='#d9b79a',n='#d5cfdf';
-  return `<svg viewBox="0 0 200 380" class="boneco" role="img" aria-label="Prévia de cores do look"><ellipse cx="100" cy="366" rx="60" ry="8" fill="rgba(0,0,0,.12)"/>
-  <rect x="62" y="330" width="34" height="22" rx="9" fill="${z.pes||n}"/><rect x="104" y="330" width="34" height="22" rx="9" fill="${z.pes||n}"/>
-  <path d="M66 200h68l-4 136h-26l-4-90l-4 90h-26z" fill="${z.baixo||n}"/>
-  <path d="M58 104q42-16 84 0l14 84h-20l-4-40v62h-64v-62l-4 40h-20z" fill="${z.cima||n}"/>
-  <rect x="90" y="84" width="20" height="24" rx="8" fill="${p}"/><circle cx="100" cy="60" r="32" fill="${p}"/>
-  ${z.barba?`<path d="M72 66q28 44 56 0q-4 30-28 32q-24-2-28-32z" fill="${z.barba}"/>`:''}
-  ${z.maq?`<circle cx="82" cy="68" r="6" fill="${z.maq}" opacity=".5"/><circle cx="118" cy="68" r="6" fill="${z.maq}" opacity=".5"/><path d="M92 78q8 6 16 0" stroke="${z.maq}" stroke-width="4" fill="none" stroke-linecap="round"/>`:''}
-  <path d="M68 56q0-34 32-34q32 0 32 34q-10-20-32-20q-22 0-32 20z" fill="${z.cabelo||'#6b6577'}"/>
-  ${z.chapeu?`<path d="M62 40q38-36 76 0l10 6h-96z" fill="${z.chapeu}"/>`:''}
-  ${z.oculos?`<g fill="${z.oculos}"><rect x="76" y="54" width="20" height="12" rx="5"/><rect x="104" y="54" width="20" height="12" rx="5"/><rect x="96" y="58" width="8" height="3"/></g>`:''}
-  ${z.ac?`<circle cx="100" cy="118" r="7" fill="${z.ac}" stroke="#2a2230" stroke-width="2"/>`:''}</svg>`}
-const quemSw=()=>`<div class="sw">${Object.entries(QUEM).map(([k,n])=>`<button class="${ST.quem===k?'on':''}" onclick="ST.quem='${k}';ST.pick=null;salvar();render()">${n}</button>`).join('')}</div>`;
-const linha=(i,btn)=>`<li><span class="dot" style="background:${cor(i.cor)}"></span><div><b>${esc(i.nome)}</b><small>${esc(i.cat)}${i.cor?' · '+esc(i.cor):''}${i.loja?' · '+esc(i.loja):''}${i.reg?' ('+esc(i.reg)+')':''}${i.obs?' · '+esc(i.obs):''}</small></div><div class="r"><b>${i.preco?grana(i.preco):'—'}</b>${btn||''}</div></li>`;
-/* ---------- montar ---------- */
-function abrirPick(n){ST.pick=cats(ST.quem)[n];ST.q='';render()}
-function escolher(id){const i=ITENS[id];if(!i)return;ST.look[ST.quem]=ST.look[ST.quem]||{};ST.look[ST.quem][i.cat]=chave(i);ST.pick=null;salvar();render()}
-function tirar(n){const c=cats(ST.quem)[n];delete ST.look[ST.quem][c];salvar();render()}
-function listaPick(){const q=ST.q.toLowerCase(),L=ITENS.filter(i=>usa(i,ST.quem)&&i.cat===ST.pick&&(!q||(i.nome+' '+i.cor+' '+i.loja).toLowerCase().includes(q))).sort((a,b)=>a.nome.localeCompare(b.nome));
-  $('#lista').innerHTML=L.map(i=>linha(i,`<button class="mini" onclick="escolher(${i.id})">Escolher</button>`)).join('')||'<li class="mut">Nada encontrado.</li>'}
-function salvarLook(){const q=ST.quem;if(!doLook(q).length){alert('Escolha pelo menos uma peça.');return}const n=prompt('Nome do look:','Look '+(ST.salvos.length+1));if(!n)return;ST.salvos.unshift({n:n.slice(0,40),quem:q,look:{...ST.look[q]},t:Date.now()});salvar();alert('Look salvo em "Meus looks".')}
-function textoLook(q,look){const it=Object.values(look).map(achar).filter(Boolean);return QUEM[q]+'\n'+it.map(i=>`- ${i.cat}: ${i.nome}${i.cor?' ('+i.cor+')':''} · ${i.loja||'loja não informada'}${i.reg?', '+i.reg:''} · ${i.preco?grana(i.preco):'s/ preço'}`).join('\n')+'\nTotal: '+grana(it.reduce((a,i)=>a+i.preco,0))}
-function copiar(t){try{navigator.clipboard.writeText(t).then(()=>alert('Copiado.'),()=>prompt('Copie o texto:',t))}catch(e){prompt('Copie o texto:',t)}}
-function vMontar(){const q=ST.quem,L=ST.look[q]||{},C=cats(q),it=doLook(q),tot=it.reduce((a,i)=>a+i.preco,0);
-  if(ST.pick)return `<div class="card"><div class="tot"><h2 style="margin:0">${esc(ST.pick)} · ${QUEM[q]}</h2><button class="mini" onclick="ST.pick=null;render()">Voltar</button></div><input style="margin:10px 0" placeholder="Buscar por nome, cor ou loja" oninput="ST.q=this.value;listaPick()"><ul class="lista" id="lista"></ul></div>`;
-  const rota={};for(const i of it){const k=i.loja||'Loja não informada';(rota[k]=rota[k]||[]).push(i)}
-  return `${quemSw()}<section class="card grid2"><div>${boneco(q)}<p class="mut c">Prévia só de cores, em manequim genérico.</p></div>
-   <ul class="slots">${C.map((c,n)=>{const i=achar(L[c]);return `<li><button onclick="abrirPick(${n})"><small>${esc(c)}</small><b>${i?esc(i.nome):'Escolher'}</b>${i&&i.preco?`<em>${grana(i.preco)}</em>`:''}</button>${i?`<button class="x" aria-label="Tirar" onclick="tirar(${n})">×</button>`:''}</li>`}).join('')||'<li class="mut">Nenhum item cadastrado para este personagem ainda.</li>'}</ul></section>
-  ${it.length?`<section class="card"><div class="tot"><span>Total do look</span><span>${grana(tot)}</span></div>
-   <h2 style="margin-top:12px">Onde comprar</h2><ul class="rota">${Object.entries(rota).map(([loja,L2])=>{const regs=[...new Set(L2.map(i=>i.reg).filter(Boolean))];return `<li><b>${esc(loja)}</b>${regs.length?` <span class="mut">· ${regs.map(esc).join(', ')}</span>`:''}<br><span class="mut">${L2.map(i=>esc(i.nome)+(i.preco?' '+grana(i.preco):'')).join(' · ')}</span> <b style="float:right">${grana(L2.reduce((a,i)=>a+i.preco,0))}</b></li>`}).join('')}</ul>
-   <div class="acoes"><button class="go" onclick="salvarLook()">Salvar look</button><button class="mini" onclick="copiar(textoLook(ST.quem,ST.look[ST.quem]))">Copiar lista</button><button class="mini" onclick="if(confirm('Limpar este look?')){ST.look[ST.quem]={};salvar();render()}">Limpar</button></div></section>`:''}`}
-/* ---------- catálogo ---------- */
-function listaCat(){const q=ST.q.toLowerCase();let L=ITENS.filter(i=>usa(i,ST.quem)&&(!ST.cat||i.cat===ST.cat)&&(!q||(i.nome+' '+i.cor+' '+i.loja+' '+i.reg).toLowerCase().includes(q)));
-  L.sort(ST.ord==='barato'?(a,b)=>a.preco-b.preco:ST.ord==='caro'?(a,b)=>b.preco-a.preco:(a,b)=>a.nome.localeCompare(b.nome));
-  $('#lista').innerHTML=(L.slice(0,300).map(i=>linha(i,`<button class="mini" onclick="escolher(${i.id});ST.tab='montar';render()">Usar</button>`)).join('')||'<li class="mut">Nada encontrado.</li>')+(L.length>300?`<li class="mut">Mostrando 300 de ${L.length}. Refine a busca.</li>`:'');
-  $('#cont').textContent=L.length+(L.length===1?' item':' itens')}
-function vCatalogo(){const C=cats(ST.quem);return `${quemSw()}<div class="card"><div class="filtros"><input placeholder="Buscar por nome, cor, loja ou região" value="${esc(ST.q)}" oninput="ST.q=this.value;listaCat()">
-  <select onchange="ST.cat=this.value;listaCat()"><option value="">Todas as categorias</option>${C.map(c=>`<option ${ST.cat===c?'selected':''}>${esc(c)}</option>`).join('')}</select>
-  <select onchange="ST.ord=this.value;listaCat()"><option value="nome">Ordem alfabética</option><option value="barato" ${ST.ord==='barato'?'selected':''}>Mais barato primeiro</option><option value="caro" ${ST.ord==='caro'?'selected':''}>Mais caro primeiro</option></select></div>
-  <p class="mut" id="cont" style="margin:0 0 4px"></p><ul class="lista" id="lista"></ul></div>`}
-/* ---------- meus looks ---------- */
-function usarSalvo(n){const s=ST.salvos[n];ST.quem=s.quem;ST.look[s.quem]={...s.look};ST.tab='montar';salvar();render()}
-function vSalvos(){return ST.salvos.length?ST.salvos.map((s,n)=>{const it=Object.values(s.look).map(achar).filter(Boolean);return `<div class="card"><div class="tot"><span>${esc(s.n)} <span class="mut">· ${QUEM[s.quem]}</span></span><span>${grana(it.reduce((a,i)=>a+i.preco,0))}</span></div><p class="mut">${it.map(i=>esc(i.nome)).join(' · ')||'Itens não encontrados no catálogo atual.'}</p>
-   <div class="acoes"><button class="mini" onclick="usarSalvo(${n})">Abrir</button><button class="mini" onclick="copiar(textoLook('${s.quem}',ST.salvos[${n}].look))">Copiar lista</button><button class="mini" onclick="if(confirm('Apagar este look?')){ST.salvos.splice(${n},1);salvar();render()}">Apagar</button></div></div>`}).join(''):'<p class="mut">Você ainda não salvou nenhum look. Monte um e toque em "Salvar look". Os looks ficam guardados só neste aparelho.</p>'}
-/* ---------- render ---------- */
-function render(){const T=[['montar','Montar look'],['catalogo','Catálogo'],['salvos','Meus looks']];
-  $('#tabs').innerHTML=T.map(([k,n])=>`<button class="${ST.tab===k?'on':''}" onclick="ST.tab='${k}';ST.pick=null;ST.q='';render()">${n}</button>`).join('');
-  if(!ITENS.length){$('#app').innerHTML='<div class="card"><h2>Catálogo vazio</h2><p>Nenhum item foi cadastrado ainda. Quem cuida do site precisa preencher o arquivo <code>itens.txt</code>.</p></div>';return}
-  $('#app').innerHTML=ST.tab==='catalogo'?vCatalogo():ST.tab==='salvos'?vSalvos():vMontar();
-  if(ST.tab==='catalogo')listaCat();else if(ST.tab==='montar'&&ST.pick)listaPick()}
-fetch('itens.txt?'+Date.now()).then(r=>r.ok?r.text():'').then(t=>{ITENS=ler(t);render()}).catch(()=>render());
-</script></body></html>
+const chave=i=>i.cat+'|'+i.nome+'|'+i.cor,usa=(i,q)=>i.quem==='A'||i.quem===q,achar=k=>ITENS.find(i=>chave
