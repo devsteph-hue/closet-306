@@ -1,0 +1,97 @@
+# loja;região;x;y   (x;y vazios = sem pino no mapa por enquanto)
+# ---------- usadas no itens.txt ----------
+Mid;Ocean Beach;;
+Aline's Thrift Store;La Perle;;
+Ferruccio Tucci;Decor District;;
+Nola;Decor District;;
+Dr Froogal;Stockyard;;
+Slinger;Decor District;;
+This/That;Decor District;;
+Clip & Fade;Stockyard;;
+Crosstown Cutz;Crosstown;;
+Pearl Hair Salon;Port Gellhorn;;
+Hair by Clair;Capri;;
+Salon Belle;Rockridge;;
+# ---------- casual e streetwear ----------
+Slinger – Southside;Vice-Dale;;
+Slinger – Peacock Bay;Vice-Dale;;
+Slinger – Tequesta;Vice-Dale;;
+Slinger – Downtown;Vice-Dale;;
+Slinger – Ocean Beach;Vice-Dale;;
+Suburban;Downtown;;
+Urban Legendz;Vice-Dale;;
+Drip Drops;Vice-Dale;;
+Stock 305;Stockyard (só Ultimate Edition);;
+This/That – Ocean Beach 1;Vice-Dale;;
+This/That – Ocean Beach 2;Vice-Dale;;
+This/That – Waning Sands;Leonard;;
+Mid – Ocean Beach 2;Vice-Dale;;
+Mid – Waning Sands;Leonard;;
+# ---------- esportivas ----------
+Alpha Sports – Downtown;Vice-Dale;;
+Alpha Sports – Ocean Beach 1;Vice-Dale;;
+Alpha Sports – Ocean Beach 2;Vice-Dale;;
+Alpha Sports – Ocean Beach 3;Vice-Dale;;
+Alpha Sports – Ocean Beach 4;Vice-Dale;;
+Alpha Sports – Waning Sands;Leonard;;
+Endzone – Downtown;Vice-Dale;;
+Endzone – Ocean Beach 1;Vice-Dale;;
+Endzone – Ocean Beach 2;Vice-Dale;;
+Endzone – Washington Beach;Vice-Dale;;
+Eris;Sahara Arena;;
+# ---------- formais ----------
+Nola – Capri;Mariana;;
+Nola – Peacock Bay;Vice-Dale;;
+Nola – Ocean Beach 1;Vice-Dale;;
+Nola – Ocean Beach 2;Vice-Dale;;
+Ferruccio Tucci – Capri;Mariana;;
+Ferruccio Tucci – Ocean Beach 1;Vice-Dale;;
+Ferruccio Tucci – Ocean Beach 2;Vice-Dale;;
+Ferruccio Tucci – Waning Sands;Leonard;;
+# ---------- souvenir e moda praia ----------
+Leroy's;Mariana;;
+The Wonder Whale;Key Lento;;
+Billie's Key Lento Gift Shop;Key Lento;;
+Key Lento Kahuna;Key Lento;;
+Lost Mines Souvenirs;Capri;;
+Souvenir Shop;Vice-Dale;;
+Dollar Domain;Vice-Dale;;
+Little Cuba Souvenir Store;Little Cuba;;
+Telegraphe;Vice-Dale;;
+Sea Swell Gifts;Vice-Dale;;
+Starboard Souvenirs;Vice-Dale;;
+Vice Style;Vice-Dale;;
+Sunshine Sally's;Vice-Dale;;
+Dock Ring Souvenirs;Vice-Dale;;
+Coquina Box;Vice-Dale;;
+Knick Knack Paddle Shack;Vice-Dale;;
+Island Gifts;Vice-Dale;;
+Washed Ashore Souvenirs;Vice-Dale;;
+Coastal Souvenirs;Vice-Dale;;
+De'luge Swimwear;Ocean Beach;;
+Larry's Lagoon;Vice-Dale;;
+Waves;Vice-Dale;;
+Gifts A GoGo;Vice-Dale;;
+Beach Please;Vice-Dale;;
+# ---------- brechós ----------
+Nifty Threads Island Wear;Key Lento;;
+Hamlet Thrift;Hamlet;;
+Bargain World;Port Gellhorn;;
+# ---------- calçados ----------
+Flip Flop House;Key Lento;;
+Callus – Capri;Mariana;;
+Callus – Decor District;Vice-Dale;;
+Callus – Ocean Beach 1;Vice-Dale;;
+Callus – Ocean Beach 2;Vice-Dale;;
+Callus – Waning Sands;Leonard;;
+Podium Sports – Southside;Vice-Dale;;
+Podium Sports – Tequesta;Vice-Dale;;
+Podium Sports – Downtown;Vice-Dale;;
+Podium Sports – Ocean Beach 1;Vice-Dale;;
+Podium Sports – Ocean Beach 2;Vice-Dale;;
+Podium Sports – Waning Sands;Leonard;;
+WHS – Little Cuba;Vice-Dale;;
+WHS – Downtown 1;Vice-Dale;;
+WHS – Downtown 2;Vice-Dale;;
+WHS – Ocean Beach;Vice-Dale;;
+WHS – Port Gellhorn;Kelly;;
