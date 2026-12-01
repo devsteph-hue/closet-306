@@ -1,8 +1,46 @@
-# quem;categoria;nome;cor;loja;região;preço;observação
-A;Parte de cima;EXEMPLO Camiseta lisa;branco;Loja exemplo;Região exemplo;25;apague esta linha
-A;Parte de baixo;EXEMPLO Calça jeans;jeans;Loja exemplo;Região exemplo;60;apague esta linha
-A;Sapatos;EXEMPLO Tênis casual;preto;Sapataria exemplo;Região exemplo;80;apague esta linha
-J;Barba;EXEMPLO Barba curta;castanho;Barbearia exemplo;Região exemplo;15;apague esta linha
-L;Maquiagem;EXEMPLO Batom;vermelho;Salão exemplo;Região exemplo;20;apague esta linha
-A;Cabelo;EXEMPLO Corte curto;castanho;Salão exemplo;Região exemplo;30;apague esta linha
-A;Óculos;EXEMPLO Óculos escuros;preto;Loja exemplo;Região exemplo;45;apague esta linha
+# quem;categoria;nome;cor;loja;região;preço;foto;observação
+# ---------- LUCIA: roupas ----------
+L;Parte de cima;Top bandana;;Aline's Thrift Store;La Perle;;;
+L;Parte de cima;Body preto;preto;Ferruccio Tucci;Decor District;;;fica no fundo da loja; há versões em vermelho, roxo e oncinha
+L;Parte de cima;Top verde de manga longa;verde;Nola;Capri;;;
+L;Parte de cima;Camiseta branca;branco;Mid;Ocean Beach;;;
+L;Parte de cima;Cardigã rosa;rosa;Mid;Ocean Beach;;;
+L;Parte de cima;Jaqueta de corrida laranja;laranja;Dr Froogal;Stockyard;;;
+L;Vestido;Vestido estampa de jornal;branco;Aline's Thrift Store;La Perle;;;
+L;Vestido;Vestido dourado com glitter;dourado;Missão Day Release;;0;;grátis se escolher este vestido na missão
+L;Parte de baixo;Calça jeans larga;jeans;Mid;Ocean Beach;;;
+L;Parte de baixo;Minissaia;;Mid;Ocean Beach;;;
+L;Sapatos;Slip-on;;Mid;Ocean Beach;;;
+# ---------- LUCIA: cabelo ----------
+L;Cabelo;Coques espetados duplos (Spiky Twin Buns);;Clip & Fade;Stockyard;;;seção Signature
+L;Cabelo;Rabo alto ondulado com tranças;;Clip & Fade;Stockyard;;;seção Signature
+L;Cabelo;Tranças Goddess;castanho;Crosstown Cutz;Crosstown;;;
+L;Cabelo;Coque com cacho na testa;;Crosstown Cutz;Crosstown;;;
+L;Cor do cabelo;Rosa com castanho;rosa;Pearl Hair Salon;Port Gellhorn;;;
+L;Cor do cabelo;Platinado quente;loiro;Crosstown Cutz;Crosstown;;;
+L;Cor do cabelo;Vermelho intenso;vermelho;Clip & Fade;Stockyard;;;também no Pearl Hair Salon
+# ---------- LUCIA: maquiagem e unhas ----------
+L;Maquiagem;Classic Vinewood;vermelho;Hair by Clair;Capri;;;batom vermelho e olho esfumado leve
+L;Maquiagem;Celestial;laranja;Salon Belle;Rockridge;;;batom coral e estrelas douradas
+L;Maquiagem;Smoky Bronze;marrom;Salon Belle;Rockridge;;;
+L;Unhas;Tartaruga marrom;marrom;Salon Belle;Rockridge;;;longas ou curtas
+L;Unhas;Vermelho brilhante com estrelas;vermelho;Qualquer salão com unhas;;;;só com o pacote Vintage Vice City
+# ---------- JASON: roupas ----------
+J;Conjunto;Conjunto jeans completo;jeans;Slinger;Decor District;;;look pronto; há versão para Lucia
+J;Parte de cima;Camisa de tricô;;This/That;Decor District;;;
+J;Parte de cima;Terno;;Ferruccio Tucci;Decor District;;;também há terno para Lucia
+J;Parte de cima;Camiseta de banda;;Aline's Thrift Store;La Perle;;;
+J;Parte de cima;Jaqueta rocker;preto;Aline's Thrift Store;La Perle;;;
+J;Parte de cima;Camiseta Righteous Slaughter;;Aline's Thrift Store;La Perle;;;
+J;Parte de baixo;Calça verde;verde;Nola;Decor District;;;
+J;Sapatos;Slip-on;;Mid;Ocean Beach;;;
+# ---------- JASON: cabelo ----------
+J;Cabelo;Ondulado penteado para trás (médio);;Qualquer salão;;;;corte padrão
+J;Cabelo;Longo penteado para trás;;Qualquer salão;;;;corte padrão
+J;Cabelo;Curto penteado para trás;;Hair by Clair;Capri;;;seção Signature
+J;Cabelo;Mullet flat top;;Pearl Hair Salon;Port Gellhorn;;;
+J;Cor do cabelo;Azul empoeirado;azul;Pearl Hair Salon;Port Gellhorn;;;
+J;Cor do cabelo;Rosa vivo;rosa;Clip & Fade;Stockyard;;;
+J;Cor do cabelo;Verde vivo;verde;Clip & Fade;Stockyard;;;
+# ---------- OS DOIS ----------
+A;Acessórios;Fones de ouvido;;Loja de eletrônicos;;;;qualquer loja de tecnologia
